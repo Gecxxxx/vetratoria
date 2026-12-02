@@ -181,7 +181,7 @@
   </header>
       <div class="season-grid season-grid--single">
 
-  <article class="season-card season-card--compact" data-reveal>
+  <article class="season-card season-card--russia season-card--compact" data-reveal>
     <header class="season-card__header">
       <div>
         <span>Россия</span>
@@ -190,18 +190,20 @@
       <strong>Май — середина сентября</strong>
     </header>
 
-    <div class="season-months" aria-label="Сезон: Май — середина сентября">
-      <span class="" data-month="jan" aria-label="ЯНВ: вне основного сезона">ЯНВ</span><span class="" data-month="feb" aria-label="ФЕВ: вне основного сезона">ФЕВ</span><span class="" data-month="mar" aria-label="МАР: вне основного сезона">МАР</span><span class="" data-month="apr" aria-label="АПР: вне основного сезона">АПР</span><span class="is-season" data-month="may" aria-label="МАЙ: основной сезон">МАЙ</span><span class="is-season" data-month="jun" aria-label="ИЮН: основной сезон">ИЮН</span><span class="is-season" data-month="jul" aria-label="ИЮЛ: основной сезон">ИЮЛ</span><span class="is-season" data-month="aug" aria-label="АВГ: основной сезон">АВГ</span><span class="is-season" data-month="sep" aria-label="СЕН: основной сезон">СЕН</span><span class="" data-month="oct" aria-label="ОКТ: вне основного сезона">ОКТ</span><span class="" data-month="nov" aria-label="НОЯ: вне основного сезона">НОЯ</span><span class="" data-month="dec" aria-label="ДЕК: вне основного сезона">ДЕК</span>
+    <div class="season-months season-months--active" aria-label="Сезон: Май — середина сентября">
+      <button class="season-month-button is-season" type="button" data-month="may" data-wind="7–12 м/с" data-windy="" data-air="" data-water="" data-wetsuit="5 мм" data-note="Обычно ветренее, чем летом. Вода ещё не успевает прогреться — берите тёплый гидрокостюм." data-label="Май" aria-pressed="true" aria-label="Май: показать условия">МАЙ</button><button class="season-month-button is-season" type="button" data-month="jun" data-wind="4–10 м/с" data-windy="" data-air="" data-water="" data-wetsuit="3 мм" data-note="Летний диапазон ветра по наблюдениям станции. Для занятий обычно подходит гидрокостюм 3 мм." data-label="Июнь" aria-pressed="false" aria-label="Июнь: показать условия">ИЮН</button><button class="season-month-button is-season" type="button" data-month="jul" data-wind="4–10 м/с" data-windy="" data-air="" data-water="" data-wetsuit="3 мм / шорты" data-note="В самые тёплые дни середины лета можно кататься в шортах. Если прохладно, пригодится гидрокостюм 3 мм." data-label="Июль" aria-pressed="false" aria-label="Июль: показать условия">ИЮЛ</button><button class="season-month-button is-season" type="button" data-month="aug" data-wind="4–10 м/с" data-windy="" data-air="" data-water="" data-wetsuit="3 мм" data-note="Ориентир для летнего катания — гидрокостюм 3 мм. Комплект и время занятия подбираем под погоду." data-label="Август" aria-pressed="false" aria-label="Август: показать условия">АВГ</button><button class="season-month-button is-season" type="button" data-month="sep" data-wind="7–12 м/с" data-windy="" data-air="" data-water="" data-wetsuit="5 мм" data-note="Станция работает до середины сентября. Ветер обычно сильнее летнего, а мелкое море быстро остывает." data-label="Сентябрь · до середины месяца" aria-pressed="false" aria-label="Сентябрь · до середины месяца: показать условия">СЕН</button>
     </div>
+    <div class="russia-season-details" data-wind-month-stats aria-live="polite" aria-atomic="true">
+    <p class="russia-season-details__month" data-wind-stat="label">Май</p>
+    <div class="russia-season-details__metrics">
+      <div><span>Обычно дует</span><strong data-wind-stat="wind">7–12 м/с</strong></div>
+      <div><span>Гидрокостюм</span><strong data-wind-stat="wetsuit">5 мм</strong></div>
+    </div>
+    <p class="russia-season-details__note" data-wind-stat="note">Обычно ветренее, чем летом. Вода ещё не успевает прогреться — берите тёплый гидрокостюм.</p>
+    <p class="russia-season-details__source">По наблюдениям команды станции. Это сезонные ориентиры, а не прогноз на день занятия.</p>
+  </div>
 
 
-    <div class="season-card__wind">
-      <span class="wind-indicator" aria-hidden="true"><i></i><i></i><i></i></span>
-      <div><b>Ветер по фактическим условиям</b><p>Мелкая вода и старт с берега помогают учиться; силу и направление ветра подтверждаем перед выходом.</p></div>
-    </div>
-    <div class="season-card__stat" aria-label="Статистика ветрового сезона">
-      <strong>5/12</strong><span>месяцев летнего ветра</span>
-    </div>
 
   </article>
       </div>
@@ -228,11 +230,11 @@
             </div>
           </article>
           <article>
-            <img src="/assets/img/russia-source/station.jpg" alt="Стабильный ветер" width="1080" height="1080" loading="lazy" decoding="async">
+            <img src="/assets/img/russia-source/station.jpg" alt="Связь по рации" width="1080" height="1080" loading="lazy" decoding="async">
             <div>
               <span>02</span>
-              <h3>Стабильный ветер</h3>
-              <p>Открытый ландшафт косы уменьшает влияние высокой застройки на поток.</p>
+              <h3>Связь по рации</h3>
+              <p>На воде инструктор подсказывает по рации: помогает выполнять упражнения и первые старты.</p>
             </div>
           </article>
           <article>
@@ -258,7 +260,7 @@
     <p>Базовые форматы сезона 2026; полный прайс — на отдельной странице.</p>
   </header><div class="dahab-sport-price-grid"><article class="dahab-sport-price-card"><small>Индивидуально</small><h3>1 час</h3><b>6 000 ₽</b><p>Инструктор, комплект и защитная экипировка.</p><a class="button button-primary" href="/russia/contacts/" data-contact-modal data-contact-intent="Записаться" data-contact-country="russia" data-contact-country-label="Россия · Должанская" data-contact-sport="Кайтсёрфинг" data-contact-email="russia@vetratoria.ru" data-contact-phone="+79884715355" data-contact-telegram="https://t.me/+79884715355">Записаться</a></article><article class="dahab-sport-price-card"><small>Индивидуальный курс</small><h3>10 часов</h3><b>54 000 ₽</b><p>После курса — скидка 50% на прокат.</p><a class="button button-primary" href="/russia/contacts/" data-contact-modal data-contact-intent="Записаться" data-contact-country="russia" data-contact-country-label="Россия · Должанская" data-contact-sport="Кайтсёрфинг" data-contact-email="russia@vetratoria.ru" data-contact-phone="+79884715355" data-contact-telegram="https://t.me/+79884715355">Записаться</a></article><article class="dahab-sport-price-card"><small>В группе</small><h3>1 час</h3><b>5 500 ₽ / человек</b><p>Цена для одного участника группы.</p><a class="button button-primary" href="/russia/contacts/" data-contact-modal data-contact-intent="Записаться" data-contact-country="russia" data-contact-country-label="Россия · Должанская" data-contact-sport="Кайтсёрфинг" data-contact-email="russia@vetratoria.ru" data-contact-phone="+79884715355" data-contact-telegram="https://t.me/+79884715355">Записаться</a></article><article class="dahab-sport-price-card"><small>Прокат</small><h3>1 час</h3><b>3 500 ₽</b><p>Самостоятельный прокат возможен после полного курса обучения.</p><a class="button button-primary" href="/russia/contacts/" data-contact-modal data-contact-intent="Записаться" data-contact-country="russia" data-contact-country-label="Россия · Должанская" data-contact-sport="Кайтсёрфинг" data-contact-email="russia@vetratoria.ru" data-contact-phone="+79884715355" data-contact-telegram="https://t.me/+79884715355">Записаться</a></article></div><div class="dahab-sport-price-actions"><a class="button button-ghost" href="/russia/kite/price/">Полный прайс</a></div></div></section>
 <section class="dahab-sport-section dahab-sport-section--soft"><div class="dahab-sport-inner dahab-sport-safety"><div class="dahab-sport-safety__copy"><p class="eyebrow">Перед выходом</p><h2>Прогноз, зона и оборудование</h2><p>Инструктор проверяет ветер, объясняет границы учебной зоны и подбирает комплект до начала практики.</p><div class="dahab-sport-safety__list"><span>Выбор стороны косы по условиям</span><span>Комплект под уровень и вес</span><span>Инструктаж перед занятием</span></div><a class="button button-primary" href="/russia/contacts/" data-contact-modal data-contact-intent="Обсудить программу" data-contact-country="russia" data-contact-country-label="Россия · Должанская" data-contact-sport="Кайтсёрфинг" data-contact-email="russia@vetratoria.ru" data-contact-phone="+79884715355" data-contact-telegram="https://t.me/+79884715355">Обсудить программу</a></div><div class="dahab-sport-safety__media"><img src="/assets/img/russia-source/flat.jpg" alt="Учебная акватория на Должанской" loading="lazy" decoding="async"></div></div></section>
-<section class="dahab-faq-section"><div class="dahab-inner"><h2>Перед первым занятием</h2><div class="dahab-faq-section__accordion" data-exclusive-accordion><details class="dahab-faq-section__item"><summary><span>Когда ребёнок может начать?</span></summary><p>Для обучения кайту вес ребёнка должен быть не менее 30 кг.</p></details><details class="dahab-faq-section__item"><summary><span>Есть ли самостоятельный прокат?</span></summary><p>Да, самостоятельный прокат возможен после полного курса обучения. Допуск и условия согласуются на станции.</p></details><details class="dahab-faq-section__item"><summary><span>Что выдаёте на урок?</span></summary><p>Выдаём спасательный жилет, при желании — шлем. При необходимости подберём гидрокостюм.</p></details><details class="dahab-faq-section__item"><summary><span>Как записаться?</span></summary><p>Позвоните на станцию желательно за день до приезда: расписание составляем на следующий день. Уроки оплачиваются по фактически проведённым занятиям.</p></details></div></div></section>
+<section class="dahab-faq-section"><div class="dahab-inner"><h2>Перед первым занятием</h2><div class="dahab-faq-section__accordion" data-exclusive-accordion><details class="dahab-faq-section__item"><summary><span>Когда ребёнок может начать?</span></summary><p>Для обучения кайту вес ребёнка должен быть не менее 30 кг.</p></details><details class="dahab-faq-section__item"><summary><span>Есть ли самостоятельный прокат?</span></summary><p>Да, самостоятельный прокат возможен после полного курса обучения. Допуск и условия согласуются на станции.</p></details><details class="dahab-faq-section__item"><summary><span>На какой берег приезжать?</span></summary><p>Перед приездом позвоните на станцию и уточните, на каком берегу встречаемся: место занятий меняется с направлением ветра.</p></details><details class="dahab-faq-section__item"><summary><span>Как работает помощь на воде?</span></summary><p>На станции дежурит спасатель: следит за акваторией и при необходимости помогает вернуться на берег. Гостям со своим оборудованием помогаем по возможности; условия выхода согласуйте на станции.</p></details><details class="dahab-faq-section__item"><summary><span>Что выдаёте на урок?</span></summary><p>Выдаём спасательный жилет, при желании — шлем. При необходимости подберём гидрокостюм.</p></details><details class="dahab-faq-section__item"><summary><span>Как записаться и оплатить занятия?</span></summary><p>Позвоните на станцию желательно за день до приезда: расписание составляем на следующий день. При записи согласуем время и берег для встречи. Оплата — по фактически проведённым урокам.</p></details></div></div></section>
 <section class="dahab-sport-cta"><img src="/assets/img/russia-source/kite.jpg" alt="Кайтсёрфинг на Должанской" loading="lazy" decoding="async"><div class="dahab-sport-cta__inner"><p class="eyebrow">Подбор программы</p><h2>Соберём занятия под ваши даты</h2><p>Напишите опыт, количество дней и выбранную дисциплину — команда предложит урок, курс или прокат.</p><div><a class="button button-primary" href="/russia/contacts/" data-contact-modal data-contact-intent="Оставить заявку" data-contact-country="russia" data-contact-country-label="Россия · Должанская" data-contact-sport="Кайтсёрфинг" data-contact-email="russia@vetratoria.ru" data-contact-phone="+79884715355" data-contact-telegram="https://t.me/+79884715355">Оставить заявку</a><a class="button button-ghost" href="/russia/">Обзор Должанской</a></div></div></section></main>
 
 <footer class="site-footer site-footer--clean" data-site-footer>

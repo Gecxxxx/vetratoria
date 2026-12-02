@@ -1,3 +1,4 @@
+import { russiaSeason } from './russia-content.mjs';
 import { mediaAlbums } from "./media.mjs";
 import { legacyArticles } from "./legacy-articles.mjs";
 
@@ -201,10 +202,11 @@ export const site = {
       seasonTitle: "Май — середина сентября",
       seasonMonths: ["may", "jun", "jul", "aug", "sep"],
       seasonNote: "С мая до середины сентября. По наблюдениям станции, май и сентябрь обычно ветренее лета; расписание подбираем под погоду.",
-      windLabel: "Ветер по фактическим условиям",
+      windLabel: "Май и сентябрь обычно ветренее лета",
       windSummary: "Мелкая вода и старт с берега помогают учиться; силу и направление ветра подтверждаем перед выходом.",
-      windStat: "5/12",
-      windStatLabel: "месяцев летнего ветра",
+      windMonths: russiaSeason,
+      windStat: "Май — сентябрь",
+      windStatLabel: "работаем до середины сентября",
       tone: "коса, мелкая вода, обучение с берега, семейные поездки и тренировки на несколько дней",
       sports: ["windsurf", "wingfoil", "kite"],
       extras: [

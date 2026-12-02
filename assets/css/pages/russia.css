@@ -32,3 +32,89 @@
     padding-inline: var(--page-gutter, 20px);
   }
 }
+
+/* The station only operates May–mid September. Conditions are station observations. */
+.season-card--russia .season-months {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.russia-season-details {
+  padding: clamp(18px, 2vw, 30px);
+  border: 1px solid rgba(255, 255, 255, .16);
+  background: #171514;
+}
+.russia-season-details__month {
+  margin: 0 0 22px;
+  color: #ff9a75;
+  font-size: var(--text-body);
+  font-weight: 500;
+}
+.russia-season-details__metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.russia-season-details__metrics > div + div {
+  padding-left: 24px;
+  border-left: 1px solid rgba(255, 255, 255, .16);
+}
+.russia-season-details__metrics span {
+  display: block;
+  color: #b9b2ab;
+  font-size: var(--text-caption);
+}
+.russia-season-details__metrics strong {
+  display: block;
+  margin-top: 8px;
+  color: var(--white);
+  font-size: clamp(23px, 2.4vw, 34px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+.russia-season-details__note {
+  min-height: 3.2em;
+  margin: 24px 0 16px;
+  color: #f0ebe6;
+  font-size: var(--text-body);
+  line-height: 1.6;
+}
+.russia-season-details__source {
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, .12);
+  color: #b9b2ab;
+  font-size: var(--text-caption);
+  line-height: 1.6;
+}
+.season-card--russia .season-month-button[aria-pressed="true"] {
+  border-color: var(--orange);
+  background: var(--orange);
+  color: #fff;
+}
+.season-card--russia .season-month-button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+@media (max-width: 480px) {
+  .russia-season-details__metrics { gap: 12px; }
+  .russia-season-details__metrics > div + div { padding-left: 12px; }
+  .russia-season-details__metrics strong { font-size: 23px; }
+  .season-card--russia .season-month-button { min-height: 44px; }
+}
+
+/* Keep the shore-selection explanation visible on mobile as well as desktop. */
+.country-russia .water-area__intro > div:last-child {
+  display: block;
+}
+@media (max-width: 480px) {
+  .season-section--compact .season-card--russia .season-card__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
+@media (max-width: 720px) {
+  .country-russia .dahab-sport-hero__inner { grid-template-columns: minmax(0, 1fr); }
+  .country-russia .dahab-sport-hero__copy,
+  .country-russia .dahab-sport-hero__media { min-width: 0; }
+  .country-russia .dahab-sport-hero__copy h1 { overflow-wrap: break-word; }
+}

@@ -200,7 +200,7 @@
         item.classList.toggle("is-selected", selected);
         item.setAttribute("aria-pressed", String(selected));
       });
-      ["wind", "windy", "air", "water"].forEach((key) => {
+      ["wind", "windy", "air", "water", "wetsuit", "note", "label"].forEach((key) => {
         const output = statsPanel.querySelector(`[data-wind-stat="${key}"]`);
         if (output) output.textContent = button.dataset[key] || "—";
       });
