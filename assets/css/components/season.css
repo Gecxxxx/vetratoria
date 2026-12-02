@@ -465,3 +465,38 @@
     transform: translateY(0);
   }
 }
+
+/* One compact calendar rhythm across all three destinations. */
+.season-section--compact { padding: clamp(28px, 3vw, 40px) 0; }
+.season-section--compact .section-heading h2 {
+  font-size: var(--text-h3);
+  line-height: 1.15;
+}
+.season-section--compact .season-card { gap: 12px; }
+.season-section--compact .season-card__header h3 { font-size: var(--text-h3); }
+.season-section--compact .season-months--active { max-width: 520px; }
+.season-section--compact .season-month-button,
+.season-section--compact .season-months span { min-height: 40px; }
+.season-section--compact .season-month-button[aria-pressed="true"] {
+  border-color: var(--orange);
+  background: var(--orange);
+  color: #fff;
+}
+.season-section--compact .season-month-button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+.wind-month-stats article { padding: 14px; }
+.wind-month-stats strong { margin-top: 6px; }
+@media (max-width: 700px) {
+  .season-section--compact .section-heading { margin-bottom: 18px; }
+  .season-section--compact .season-month-button,
+  .season-section--compact .season-months span { min-height: 44px; }
+}
+@media (max-width: 480px) {
+  .season-section--compact .season-card__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
