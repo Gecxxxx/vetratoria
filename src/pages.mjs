@@ -409,7 +409,7 @@ for (const country of site.countries) {
     eyebrow: `${country.region} · контакты`,
     title: contact.pageTitle,
     description: contact.pageDescription,
-    image: country.key === "dahab" ? "/assets/img/contacts/dahab-hero.webp" : country.hero
+    image: country.key === "dahab" ? "/assets/img/contacts/dahab-hero.webp" : country.key === "vietnam" ? "/assets/img/vietnam-source/current-station-panorama.webp" : country.hero
   });
 
   for (const sportKey of country.sports) {
@@ -457,7 +457,7 @@ for (const country of site.countries) {
 }
 
 pages.push(
-  { path: "/vietnam/how-to-get/", kind: "route", country: "vietnam", eyebrow: "Муйне · дорога", title: "Как добраться до Ветратории в Муйне", description: "Станция у отеля Matie в Муйне, переезд из Хошимина и подготовка к поездке со своим снаряжением.", image: "/assets/img/vietnam-source/station-seafront.webp" },
+  { path: "/vietnam/how-to-get/", kind: "route", country: "vietnam", eyebrow: "Муйне · дорога", title: "Как добраться до Ветратории в Муйне", description: "Станция у отеля Matie в Муйне, переезд из Хошимина и подготовка к поездке со своим снаряжением.", image: "/assets/img/vietnam-source/current-station-panorama.webp" },
   {
     path: "/russia/accommodation/",
     kind: "accommodation",
@@ -530,7 +530,7 @@ export const allPages = [...byPath.values()].sort((a, b) => a.path.localeCompare
 export const countriesByKey = countryByKey;
 
 const vietnamMeta = {
-  "/vietnam/": ["Ветратория Муйне — виндсёрфинг, вингфойлинг, сёрфинг и кайтсёрфинг", "Школа и станция Ветратория в Муйне: четыре дисциплины, обучение, прокат, цены, адрес и подготовка к поездке во Вьетнам.", "station.jpg"],
+  "/vietnam/": ["Ветратория Муйне — виндсёрфинг, вингфойлинг, сёрфинг и кайтсёрфинг", "Школа и станция Ветратория в Муйне: четыре дисциплины, обучение, прокат, цены, адрес и подготовка к поездке во Вьетнам.", "current-station-panorama.webp"],
   "/vietnam/windsurf/": ["Виндсёрфинг в Муйне — обучение и прокат | Ветратория", "Уроки виндсёрфинга с нуля, курсы на 3 и 7 дней, самостоятельная практика и прокат в Муйне. Программа, оборудование и запись.", "windsurf-launch.webp"],
   "/vietnam/wingfoil/": ["Вингфойлинг в Муйне — уроки и фойл за катером | Ветратория", "Управление вингом, баланс на доске и переход к фойлу. Преимущественно индивидуальные занятия в Муйне, тренировка за катером.", "community.jpg"],
   "/vietnam/kite/": ["Кайтсёрфинг в Муйне — обучение на Малибу | Ветратория", "Уроки кайтсёрфинга на споте Малибу: безопасность, управление кайтом, бодидраг и старт с доской. Форматы, цены и запись.", "station.jpg"],
@@ -539,7 +539,7 @@ const vietnamMeta = {
   "/vietnam/kite/price/": ["Цены на кайтсёрфинг в Муйне — урок и курс | Ветратория", "Стоимость часового урока и курса кайтсёрфинга 5–10 часов на Малибу. Состав услуги, оборудование и запись на обучение.", "station.jpg"],
   "/vietnam/wingfoil/price/": ["Цены на вингфойл в Муйне — индивидуально и в группе", "Стоимость урока вингфойлинга, группы из 2–3 участников и индивидуального занятия на фойле за катером. Длительность и состав форматов.", "community.jpg"],
   "/vietnam/surf/price/": ["Цены на сёрфинг в Муйне — уроки, прокат досок и SUP", "Индивидуальные уроки сёрфинга на Малибу, продолжительность занятий, прокат серфборда и SUP. Стоимость и запись в Ветратории.", "surf-wave.webp"],
-  "/vietnam/team/": ["О школе и станции Ветратория в Муйне", "Ветратория в Муйне с 2011 года: обучение четырём дисциплинам, станция у Matie и подбор снаряжения для поездки.", "station-seafront.webp"],
+  "/vietnam/team/": ["О школе и станции Ветратория в Муйне", "Ветратория в Муйне с 2011 года: обучение четырём дисциплинам, станция у Matie и подбор снаряжения для поездки.", "current-station-front.webp"],
 };
 for (const page of allPages) {
   const meta = vietnamMeta[page.path];

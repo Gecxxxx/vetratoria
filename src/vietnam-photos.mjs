@@ -123,7 +123,82 @@ export const vietnamPhotos = {
 
 vietnamPhotos["wing-riding"] = { src: "/assets/img/vietnam-source/community.jpg", label: "Вингфойл", alt: "Райдер с оранжевым вингом на фойле в Муйне", width: 2000, height: 1333 };
 
-export const vietnamGalleryPhotos = (keys = Object.keys(vietnamPhotos).filter((key) => key !== "wing-riding")) => keys.map((key) => {
+// Current station photos supplied by the station team on 10 December 2026.
+export const vietnamCurrentPhotoKeys = ["current-station-panorama", "current-station-courtyard", "current-wing-racks", "current-windsurf-equipment", "current-wing-preparation", "current-station-waterfront", "current-station-gear", "current-station-passage", "current-station-rest", "current-station-front"];
+Object.assign(vietnamPhotos, {
+  "current-station-panorama": {
+    "src": "/assets/img/vietnam-source/current-station-panorama.webp",
+    "label": "Станция у пляжа",
+    "alt": "Пальмы, пляж и оборудование у станции Ветратория в Муйне",
+    "width": 1280,
+    "height": 721
+  },
+  "current-station-courtyard": {
+    "src": "/assets/img/vietnam-source/current-station-courtyard.webp",
+    "label": "На станции",
+    "alt": "Площадка станции с вингами и зоной отдыха под навесом",
+    "width": 1280,
+    "height": 721
+  },
+  "current-wing-racks": {
+    "src": "/assets/img/vietnam-source/current-wing-racks.webp",
+    "label": "Винги RRD",
+    "alt": "Винги и доски под навесом у выхода на пляж",
+    "width": 1280,
+    "height": 721
+  },
+  "current-windsurf-equipment": {
+    "src": "/assets/img/vietnam-source/current-windsurf-equipment.webp",
+    "label": "Виндсёрфинг",
+    "alt": "Доски и паруса на стойках у станции",
+    "width": 1280,
+    "height": 721
+  },
+  "current-wing-preparation": {
+    "src": "/assets/img/vietnam-source/current-wing-preparation.webp",
+    "label": "Подготовка к катанию",
+    "alt": "Подготовка оранжевого винга на площадке станции",
+    "width": 1280,
+    "height": 721
+  },
+  "current-station-waterfront": {
+    "src": "/assets/img/vietnam-source/current-station-waterfront.webp",
+    "label": "Выход на воду",
+    "alt": "Песчаный пляж и акватория перед станцией в Муйне",
+    "width": 1280,
+    "height": 721
+  },
+  "current-station-gear": {
+    "src": "/assets/img/vietnam-source/current-station-gear.webp",
+    "label": "Экипировка",
+    "alt": "Спасательные жилеты, шлемы и трапеции под навесом",
+    "width": 1280,
+    "height": 721
+  },
+  "current-station-passage": {
+    "src": "/assets/img/vietnam-source/current-station-passage.webp",
+    "label": "Под навесом",
+    "alt": "Проход вдоль стоек с досками и места для отдыха",
+    "width": 1280,
+    "height": 721
+  },
+  "current-station-rest": {
+    "src": "/assets/img/vietnam-source/current-station-rest.webp",
+    "label": "Между каталками",
+    "alt": "Место отдыха в тени рядом с парусами",
+    "width": 1280,
+    "height": 721
+  },
+  "current-station-front": {
+    "src": "/assets/img/vietnam-source/current-station-front.webp",
+    "label": "Ветратория Муйне",
+    "alt": "Паруса, доски и подготовка винга на станции",
+    "width": 1280,
+    "height": 721
+  }
+});
+
+export const vietnamGalleryPhotos = (keys = Object.keys(vietnamPhotos).filter((key) => key !== "wing-riding" && !key.startsWith("current-"))) => keys.map((key) => {
   const photo = vietnamPhotos[key];
   return [photo.src, photo.label, photo.alt, photo.alt, photo.width, photo.height];
 });
